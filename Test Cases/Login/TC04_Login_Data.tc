@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC04_Login_Data</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Naura A</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Naura A</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>42f27428-0907-4167-a154-598db6ed8177</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>42f27428-0907-4167-a154-598db6ed8177</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>34a250c1-2124-4601-b4f0-d7960c487c85</testCaseGuid>
+</TestCaseEntity>

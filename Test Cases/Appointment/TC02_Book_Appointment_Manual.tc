@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02_Book_Appointment_Manual</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Naura A</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Naura A</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>42f27428-0907-4167-a154-598db6ed8177</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>42f27428-0907-4167-a154-598db6ed8177</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>16ce22f6-e239-4ced-94dc-64f03b0d18c3</testCaseGuid>
+</TestCaseEntity>

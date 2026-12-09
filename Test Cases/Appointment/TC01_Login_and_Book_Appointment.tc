@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01_Login_and_Book_Appointment</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Naura A</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Naura A</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>42f27428-0907-4167-a154-598db6ed8177</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>42f27428-0907-4167-a154-598db6ed8177</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2ea6de59-1127-455f-a91e-00df57a79cd9</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Login</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Naura A</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Naura A</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>42f27428-0907-4167-a154-598db6ed8177</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>42f27428-0907-4167-a154-598db6ed8177</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a8e2f327-999a-4fd0-91d4-2b0e76e58e81</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>286adbc1-1835-4a58-ab43-0130316e2327</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>296c4b27-9895-4810-a403-07fbc04f4233</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>286adbc1-1835-4a58-ab43-0130316e2327</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>296c4b27-9895-4810-a403-07fbc04f4233</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>
